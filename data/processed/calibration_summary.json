@@ -1,0 +1,27 @@
+{
+  "source": "NYC TLC High Volume FHV trip records, 2024-10 (fhvhv_tripdata_2024-10.parquet)",
+  "rows_raw": 20028282,
+  "rows_used": 18940954,
+  "zones": 255,
+  "trips_per_day_mean": 610998.5161290322,
+  "requests_per_period_mean": 4267.2330357142855,
+  "busy_minutes_mean": 24.278542850411142,
+  "busy_minutes_median": 20.95,
+  "on_trip_drivers_mean": 10340.139285714286,
+  "on_trip_drivers_min": 1255.5,
+  "on_trip_drivers_max": 20552.25,
+  "fare_mean": 24.59759227650307,
+  "driver_pay_mean": 19.093836842114733,
+  "sd_log_day": 0.04494306543792142,
+  "sd_log_zone_day": 0.07619534983702607,
+  "sd_log_hour": 0.055456583659506925,
+  "rho_hour": 0.7374310967044563,
+  "neighbor_minutes": 12.0,
+  "neighbors_median": 9.0,
+  "cluster_within_trip_share": {
+    "6": 0.734172682115167,
+    "24": 0.4314633254481268,
+    "72": 0.20646024482188172
+  },
+  "period_minutes": 10
+}

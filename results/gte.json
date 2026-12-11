@@ -1,0 +1,152 @@
+{
+  "grid_eps0.3_eta0.0_tau2.0": {
+    "trips": 0.028497175770287264,
+    "bookings": -0.07470640612181764,
+    "trips_chunk_sd": 0.00016085742473268664,
+    "bookings_chunk_sd": 0.000185708023620118
+  },
+  "grid_eps0.3_eta0.5_tau0.5": {
+    "trips": 0.02968249897257813,
+    "bookings": -0.07354023205833915,
+    "trips_chunk_sd": 0.0001761129751399268,
+    "bookings_chunk_sd": 0.0002102832848344724
+  },
+  "grid_eps0.3_eta0.5_tau2.0": {
+    "trips": 0.029665077843179066,
+    "bookings": -0.07355234576997438,
+    "trips_chunk_sd": 0.00016969614158037302,
+    "bookings_chunk_sd": 0.0002029161268972322
+  },
+  "grid_eps0.3_eta0.5_tau8.0": {
+    "trips": 0.02965607935453002,
+    "bookings": -0.07355209524527764,
+    "trips_chunk_sd": 0.000167683817471894,
+    "bookings_chunk_sd": 0.0001991421022708855
+  },
+  "grid_eps0.3_eta1.2_tau0.5": {
+    "trips": 0.030461797267435475,
+    "bookings": -0.0727655235817172,
+    "trips_chunk_sd": 0.0001961558015699306,
+    "bookings_chunk_sd": 0.0002341984275510664
+  },
+  "grid_eps0.3_eta1.2_tau2.0": {
+    "trips": 0.030427734549856922,
+    "bookings": -0.0727927509673581,
+    "trips_chunk_sd": 0.00017954016226271583,
+    "bookings_chunk_sd": 0.00021684614435369624
+  },
+  "grid_eps0.3_eta1.2_tau8.0": {
+    "trips": 0.030417566291511322,
+    "bookings": -0.07279185832485555,
+    "trips_chunk_sd": 0.00017265601395902465,
+    "bookings_chunk_sd": 0.00020811928218931317
+  },
+  "grid_eps0.6_eta0.0_tau2.0": {
+    "trips": 0.05733092518810068,
+    "bookings": -0.04916056821204359,
+    "trips_chunk_sd": 0.0001238677060661575,
+    "bookings_chunk_sd": 0.00017828023673501612
+  },
+  "grid_eps0.6_eta0.5_tau0.5": {
+    "trips": 0.060026685571037575,
+    "bookings": -0.04653531487342602,
+    "trips_chunk_sd": 0.00015433481107659104,
+    "bookings_chunk_sd": 0.000206836622953326
+  },
+  "grid_eps0.6_eta0.5_tau2.0": {
+    "trips": 0.059997719592312926,
+    "bookings": -0.046555326594368146,
+    "trips_chunk_sd": 0.00015168588000331152,
+    "bookings_chunk_sd": 0.00020692323060132503
+  },
+  "grid_eps0.6_eta0.5_tau8.0": {
+    "trips": 0.0599808179372871,
+    "bookings": -0.046553807115132545,
+    "trips_chunk_sd": 0.00014606528889933492,
+    "bookings_chunk_sd": 0.00020118449416037506
+  },
+  "grid_eps0.6_eta1.2_tau0.5": {
+    "trips": 0.061743240275310474,
+    "bookings": -0.04484127246554859,
+    "trips_chunk_sd": 0.00018033718599482122,
+    "bookings_chunk_sd": 0.00022858039950542907
+  },
+  "grid_eps0.6_eta1.2_tau2.0": {
+    "trips": 0.06169336593857344,
+    "bookings": -0.04488168811220916,
+    "trips_chunk_sd": 0.00017155536187122422,
+    "bookings_chunk_sd": 0.00022428983889986772
+  },
+  "grid_eps0.6_eta1.2_tau8.0": {
+    "trips": 0.061683248521962,
+    "bookings": -0.04487034826199285,
+    "trips_chunk_sd": 0.0001613527743864165,
+    "bookings_chunk_sd": 0.00021616010632440579
+  },
+  "grid_eps1.0_eta0.0_tau2.0": {
+    "trips": 0.09614122300190991,
+    "bookings": -0.014747821809736189,
+    "trips_chunk_sd": 0.00016515485005752712,
+    "bookings_chunk_sd": 0.00016581771130776992
+  },
+  "grid_eps1.0_eta0.5_tau0.5": {
+    "trips": 0.10143089079866924,
+    "bookings": -0.009666102295592255,
+    "trips_chunk_sd": 0.00015034431274172456,
+    "bookings_chunk_sd": 0.00017585466980742112
+  },
+  "grid_eps1.0_eta0.5_tau2.0": {
+    "trips": 0.1014036959451044,
+    "bookings": -0.00967793377477652,
+    "trips_chunk_sd": 0.00014217129885446366,
+    "bookings_chunk_sd": 0.0001739158374381041
+  },
+  "grid_eps1.0_eta0.5_tau8.0": {
+    "trips": 0.10136968075780395,
+    "bookings": -0.009679567536790668,
+    "trips_chunk_sd": 0.00012911533228207863,
+    "bookings_chunk_sd": 0.0001609497196780136
+  },
+  "grid_eps1.0_eta1.2_tau0.5": {
+    "trips": 0.10470411106299338,
+    "bookings": -0.00647570751806642,
+    "trips_chunk_sd": 0.00015210528037020436,
+    "bookings_chunk_sd": 0.00017941223825063485
+  },
+  "grid_eps1.0_eta1.2_tau2.0": {
+    "trips": 0.10465397610321175,
+    "bookings": -0.006509069348428792,
+    "trips_chunk_sd": 0.00015753900569182372,
+    "bookings_chunk_sd": 0.00019383257552898868
+  },
+  "grid_eps1.0_eta1.2_tau8.0": {
+    "trips": 0.10464123672084091,
+    "bookings": -0.006484384201275534,
+    "trips_chunk_sd": 0.00013959719193775753,
+    "bookings_chunk_sd": 0.00017774543150781108
+  },
+  "tight_u0.4": {
+    "trips": 0.06291914848652869,
+    "bookings": -0.043877629949585606,
+    "trips_chunk_sd": 0.00013964852168481173,
+    "bookings_chunk_sd": 0.00020190844243038887
+  },
+  "tight_u0.6": {
+    "trips": 0.05449040394129995,
+    "bookings": -0.05137165104754496,
+    "trips_chunk_sd": 0.00017353153974231328,
+    "bookings_chunk_sd": 0.00023566644820080505
+  },
+  "pricecut_passthrough1": {
+    "trips": 0.0547833514087499,
+    "bookings": -0.051670412143051014,
+    "trips_chunk_sd": 0.00013140395003521715,
+    "bookings_chunk_sd": 0.00018366900003319225
+  },
+  "aa_no_discount": {
+    "trips": 0.0,
+    "bookings": 0.0,
+    "trips_chunk_sd": 0.0,
+    "bookings_chunk_sd": 0.0
+  }
+}
